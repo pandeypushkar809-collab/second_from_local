@@ -7,7 +7,9 @@ authors = [
     { name = "Pushkar", email = "pandeypushkar809@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.120.3",
+]
 
 [project.scripts]
 second-from-local = "second_from_local:main"
